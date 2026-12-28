@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![LCHI Tactical Banner](public/assets/banner.png)
 
 ## 🏛️ LCHI Felsefesi: "Yalın Harp ve Teknolojik Stoacılık"
